@@ -24,6 +24,5 @@ int fibonacci(int index) {
 		return index;
 	}
 	
-
 	return recursion(index);
 }
